@@ -8,9 +8,9 @@
 ## 2. Hosting on Heroku
 * The full stack website will be hosted on Heroku
 ## 3. Likes
-* 
+*
 ## 4. Following
-
+*
 ## 5. Profile Page
 ### Users can view a profile page in 3 states:
 1. Own Profile: The user's own profile can view all posts, edit and delete posts, (maybe: change profile picture)
@@ -18,6 +18,8 @@
 3. Following State: Viewing another user's profile who you are following will show all posts of that user
 * Extra Feature: Normally, a user's profile page will show all posts to users who are following them. This feature adds the ability to limit the amount of posts followers can see on your profile page
 ## 6. Feed Page
-* Users can view, like, Posts from people you follow
+* Users can view a list of posts from people they follow.
+* Users can like posts on the feed page
+* Users can click on the users name who made the post to view their profile page, and follow them from there
 ## 7. Explore Page
 * New users can see posts from global users to find people to follow
