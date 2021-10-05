@@ -12,7 +12,7 @@
 ## 4. Following
 
 ## 5. Profile Page
-* Users can view a profile page in 3 states:
+### Users can view a profile page in 3 states:
 1. Own Profile: The user's own profile can view all posts, edit and delete posts, (maybe: change profile picture)
 2. Spectator State: Viewing another user's profile will show the most recent 3 posts of that user, with a box that says "follow if you want to see more"
 3. Following State: Viewing another user's profile who you are following will show all posts of that user
