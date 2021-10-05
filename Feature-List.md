@@ -13,10 +13,10 @@
 
 ## 5. Profile Page
 * Users can view a profile page in 3 states:
-** Own Profile: The user's own profile can view all posts, edit and delete posts, (maybe: change profile picture)
-** Spectator State: Viewing another user's profile will show the most recent 3 posts of that user, with a box that says "follow if you want to see more"
-** Following State: Viewing another user's profile who you are following will show all posts of that user
-** Extra Feature: Normally, a user's profile page will show all posts to users who are following them. This feature adds the ability to limit the amount of posts followers can see on your profile page
+1. Own Profile: The user's own profile can view all posts, edit and delete posts, (maybe: change profile picture)
+2. Spectator State: Viewing another user's profile will show the most recent 3 posts of that user, with a box that says "follow if you want to see more"
+3. Following State: Viewing another user's profile who you are following will show all posts of that user
+* Extra Feature: Normally, a user's profile page will show all posts to users who are following them. This feature adds the ability to limit the amount of posts followers can see on your profile page
 ## 6. Feed Page
 * Users can view, like, Posts from people you follow
 ## 7. Explore Page
