@@ -38,19 +38,18 @@
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying the homepage.
-      * So that I can easily log out to keep my information secure.
+    * I can log out of my account and be redirected to the landing page where I can login again.
 
 ## Following Feed 
 
-### 
+* When logged in, I can see posts of people I follow in the order of most recent
+* I can click on the username of users posts which will bring me to that user's profile page
 
-*
 
 ## Explore Page
-### 
 
-*
+* I can click on the explore page icon on the navigation bar, which will bring me to a page that has posts from users I'm not following
+* I can click on the posts on the explore page 
 
 ## Likes
 ###
@@ -58,11 +57,11 @@
 
 ## Comments
 ###
-*
+* 
 
 ## Posts
 ### 
-*
+* When I submit a post from any page, I get redirected to the `/feed` page, and my created post is shown at the top
 
 ## Following/Followers 
 ###
