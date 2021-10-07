@@ -12,6 +12,10 @@ List of user stories for each feature
 
 Schema of the PostgreSQL database
 
+## [Redux State Shape](./redux-state-shape)
+
+Shape of the Redux State being used on the front end
+
 ## [API Routes](./API-Routes)
 
 API routes that return JSON and that will be used by the frontend routes for accessing the database from the backend
