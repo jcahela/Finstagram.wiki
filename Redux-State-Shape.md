@@ -21,7 +21,11 @@
                            "userId": 1
                            "description": "I enjoyed going to this place and taking a picture of my food"
                            "content": aws_url_of_picture_or_video
-                           "likes":
+                           "likes": 
+                               {
+                                  1: { userId: 1, postId: 3 }
+                                  
+                               }
                            "comments":
                          }
                   }
