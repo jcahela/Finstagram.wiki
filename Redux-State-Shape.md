@@ -14,7 +14,7 @@
                        "followers": {}
                    }
           },
-  "session_users_posts": 
+  "sessionUsersPosts": 
                   {
                     "1": 
                          {
@@ -41,7 +41,7 @@
                                },
                          }
                   },
-  "followed_users_posts": 
+  "followedUsersPosts": 
                   {
                     "1": 
                          {
@@ -68,7 +68,7 @@
                                },
                          }
                   },
-  "non_followed_users_posts": 
+  "nonFollowedUsersPosts": 
                   {
                     "1": 
                          {
