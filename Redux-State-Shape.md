@@ -23,8 +23,8 @@
                            "content": "aws_url_of_picture_or_video",
                            "likes": 
                                {
-                                  "1": { "userId": 1, "postId": 1 },
-                                  "4": { "userId": 2, "postId": 1 }
+                                  "1(userId)": { "userId": 1, "postId": 1 },
+                                  "2(userId)": { "userId": 2, "postId": 1 }
                                },
                            "comments": 
                                {
